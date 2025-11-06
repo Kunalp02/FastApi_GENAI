@@ -1,0 +1,28 @@
+[project]
+name = "modular-rag-backend"
+version = "0.1.0"
+description = "Modular RAG backend with providers, agents, and tools"
+authors = [{name = "Kunal Patil"}]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "PyPDF2",
+    "requests",
+    "pandas",
+    "langchain",
+    "chromadb",
+    "langchain-ollama",
+    "streamlit",
+    "python-multipart",
+    "tqdm",
+    "langchain-text-splitters>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-chroma>=1.0.0",
+]
+
+[tool.uv]
+
+#[tool.uv.run]
+# default command for `uv run`
+#backend = "uvicorn main:app --host 0.0.0.0 --port 50000 --reload"

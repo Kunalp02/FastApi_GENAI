@@ -1,0 +1,20 @@
+# backend/config.yaml
+vector_store:
+  provider: chroma
+  persist_path: ./backend/storage/chroma_db
+  collection_name: documents
+
+embeddings:
+  provider: ollama
+  model: nomic-embed-text
+  base_url: http://localhost:11434
+
+llm:
+  provider: ollama
+  model: qwen3:1.7b
+  base_url: http://localhost:11434
+
+retrieval:
+  top_k: 5
+  chunk_size: 2000
+  chunk_overlap: 200
